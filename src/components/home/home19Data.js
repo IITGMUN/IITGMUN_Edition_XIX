@@ -1,4 +1,5 @@
-export const APPLY_URL = "https://tr.ee/LOl6SKumoN";
+export const APPLY_URL =
+  "https://docs.google.com/forms/d/e/1FAIpQLScscUAeYWLNUpqtHMtZrL0TjeitVWZb9IBxYbyDkt57z3o3OQ/viewform";
 export const ALCHERINGA_URL = "https://alcheringa.in/home";
 export const CONTACT_EMAIL = "iitgmun@alcheringa.in";
 
