@@ -318,7 +318,7 @@
 
 .home19-hero__art-wrap {
   position: absolute;
-  top: clamp(-252px, -16.7vw, -120px);
+  top: clamp(-180px, -11.9vw, -60px);
   right: clamp(-60px, -1.8vw, 0px);
   width: min(69.5vw, 1051px);
   pointer-events: none;
@@ -1261,7 +1261,7 @@
   .home19-hero__art-wrap {
     width: 78vw;
     right: -12%;
-    top: -4%;
+    top: 2%;
     opacity: 0.78;
   }
 
