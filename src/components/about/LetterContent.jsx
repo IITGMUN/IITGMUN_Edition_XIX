@@ -1,5 +1,5 @@
-// Ensure this path is correct for your project
-import sgImage from "../../assets/images/about/vaishnav.png";
+// Image import disabled: asset "vaishnav.png" removed to reduce repo size (was missing, broke the build).
+// import sgImage from "../../assets/images/about/vaishnav.png";
 
 const LetterContent = () => {
   return (
@@ -49,9 +49,10 @@ const LetterContent = () => {
         </div>
       </div>
 
-      {/* Right Side: Image - HIDDEN ON MOBILE */}
+      {/*
+      Right Side: Image - HIDDEN ON MOBILE
+      Disabled along with the sgImage import above (missing asset).
       <div className="hidden lg:flex w-full lg:w-2/5 justify-center lg:justify-center relative z-20">
-        {/* MAXIMUM SIZE: w-[1000px] on desktop with large negative margins */}
         <div className="w-[720px] md:w-[1300px] lg:w-[1500px] lg:-ml-28 lg:-mb-32">
           <img
             className="w-full h-auto object-contain drop-shadow-2xl"
@@ -60,6 +61,7 @@ const LetterContent = () => {
           />
         </div>
       </div>
+      */}
     </div>
   );
 };
