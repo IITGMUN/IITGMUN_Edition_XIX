@@ -742,7 +742,7 @@
   z-index: 1;
   width: 100.4%;
   margin-left: -0.2%;
-  margin-top: clamp(-380px, -29vw, -180px);
+  margin-top: clamp(-600px, -29vw, -180px);
   margin-bottom: -2%;
   pointer-events: none;
 }
