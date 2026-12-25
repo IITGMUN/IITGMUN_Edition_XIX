@@ -1,19 +1,10 @@
+// STUBBED: Meet the Team section disabled — team photo assets removed to reduce repo size.
+// Original implementation (with broken/missing image imports) preserved below for reference.
+// To restore: re-add the team photo assets, uncomment, and remove the stub return below.
+/*
 import TeamCard from "./TeamCard";
 
 // Image Imports
-import profile1 from "../../assets/images/about/profile 1.png";
-import profile2 from "../../assets/images/about/profile 2.png";
-import ketan from "../../assets/images/about/Profile 4.png";
-import adityan from "../../assets/images/about/Profile 5.png";
-import pratham from "../../assets/images/about/Profile 6.png";
-import samarth from "../../assets/images/about/Profile 7.png";
-import advait from "../../assets/images/about/Profile 8.png";
-import basith from "../../assets/images/about/Profile 12.png";
-import kausth from "../../assets/images/about/Profile 13.png";
-import vedika from "../../assets/images/about/Profile 14.png";
-import Rishith from "../../assets/images/about/Profile 15.png";
-import Rishith2 from "../../assets/images/about/Profile 16.png";
-import Rishith3 from "../../assets/images/about/Profile 17.png";
 
 const MeetTheTeam = () => {
   const team = [
@@ -102,8 +93,6 @@ const MeetTheTeam = () => {
 
   return (
     <div className="px-4 py-10 w-full relative bg-[#F3F8F9] mt-20">
-      {/* Header Section */}
-      {/* Fix: Reduced mb-36 to mb-12 on mobile, kept mb-36 on md/lg */}
       <div className="w-full flex justify-center mb-12 md:mb-36 mt-8">
         <div className="inline-flex justify-start items-center gap-3 md:gap-6">
           <div className="w-16 md:w-44 h-[3px] bg-gradient-to-r from-transparent to-blue-800 rounded-l-full"></div>
@@ -114,8 +103,6 @@ const MeetTheTeam = () => {
         </div>
       </div>
 
-      {/* High Council Grid */}
-      {/* Fix: Reduced gap-10 to gap-y-12 gap-x-6 on mobile */}
       <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-y-12 md:gap-10 max-w-4xl mx-auto mb-12 md:mb-16">
         {team2.map(([name, position, socialMedia, img]) => (
           <TeamCard
@@ -129,7 +116,6 @@ const MeetTheTeam = () => {
         ))}
       </div>
 
-      {/* Secretariat Grid */}
       <div className="w-full flex flex-wrap justify-center gap-y-12 md:gap-10 max-w-6xl mx-auto">
         {team.map(([name, position, socialMedia, img]) => (
           <div key={name} className="w-full md:w-[30%] flex justify-center">
@@ -145,6 +131,13 @@ const MeetTheTeam = () => {
       </div>
     </div>
   );
+};
+
+export default MeetTheTeam;
+*/
+
+const MeetTheTeam = () => {
+  return null;
 };
 
 export default MeetTheTeam;
