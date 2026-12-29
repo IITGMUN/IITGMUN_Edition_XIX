@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import Navbar from "../components/common/Navbar";
 import Mnavbar from "../components/common/MobileNav";
 import Footer from "../components/common/Footer";
-import hofHero from "../assets/images/hallOfFame/image.png";
+import hofHero from "../assets/images/hallOfFame/image.webp";
 import lok from "../assets/images/hallOfFame/loksabha.svg";
 import PropTypes from "prop-types";
 

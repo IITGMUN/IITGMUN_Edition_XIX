@@ -1,4 +1,4 @@
-import unicefArt from "../../assets/homepage19/unicef_art.png";
+import unicefArt from "../../assets/homepage19/unicef_art.webp";
 import ecofinArt from "../../assets/homepage19/ecofin_art.webp";
 import caiArt from "../../assets/homepage19/cai_art.webp";
 import { APPLY_URL } from "./home19Data";

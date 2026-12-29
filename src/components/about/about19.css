@@ -1,0 +1,417 @@
+/* About Us page — exact Figma layout & token styles (1512px canvas, reuses --h19-* tokens) */
+
+.about19-root {
+  background-color: var(--h19-navy);
+  color: var(--h19-cream);
+  overflow-x: clip;
+}
+
+/* Override Navbar19 header background & active link color only on About Us */
+.about19-root .home19-header {
+  background-color: var(--h19-navy);
+}
+
+.about19-root .home19-mobile-drawer {
+  background-color: var(--h19-navy);
+}
+
+.about19-root .home19-nav__link--active {
+  color: var(--h19-gold-bright);
+}
+
+/* Shared section inner container matching Figma 96px side margins on 1512px */
+.about19-container {
+  width: 100%;
+  max-width: 1512px;
+  margin-inline: auto;
+  padding-inline: clamp(20px, 6.35vw, 96px);
+}
+
+/* 01 HERO — WHAT IS A MUN? */
+.about19-hero {
+  position: relative;
+  width: 100%;
+  background-color: var(--h19-navy);
+  padding-top: clamp(36px, 3.44vw, 52px);
+  overflow: hidden;
+}
+
+.about19-hero__copy {
+  position: relative;
+  z-index: 2;
+}
+
+.about19-root .about19-hero__eyebrow {
+  font-family: var(--h19-font-sans);
+  font-size: clamp(14px, 1.19vw, 18px);
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: var(--h19-btn-hero);
+  margin-bottom: clamp(12px, 1.12vw, 17px);
+}
+
+.about19-root .about19-hero__title {
+  font-family: var(--h19-font-sans);
+  font-size: clamp(46px, 7.94vw, 120px);
+  font-weight: 400;
+  line-height: 0.84;
+  letter-spacing: -0.09em;
+  text-transform: uppercase;
+  color: var(--h19-cream);
+  margin-left: -0.075em;
+}
+
+.about19-hero__art-wrap {
+  width: 100%;
+  margin-top: clamp(40px, 7.8vw, 118px);
+}
+
+.about19-hero__art {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+/* 02 EDITORIAL INTRO PARAGRAPH */
+.about19-intro {
+  width: 100%;
+  background-color: var(--h19-parchment);
+  padding-block: clamp(64px, 7.94vw, 120px);
+}
+
+.about19-intro__text {
+  font-family: var(--h19-font-serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(26px, 3.17vw, 48px);
+  line-height: 1.16;
+  letter-spacing: -0.02em;
+  color: var(--h19-navy);
+  max-width: 1240px;
+}
+
+/* 03 ABOUT IITGMUN EDITION XIX */
+.about19-edition {
+  position: relative;
+  width: 100%;
+  background-color: var(--h19-midnight);
+  padding-top: clamp(48px, 4.76vw, 72px);
+  padding-bottom: clamp(48px, 5.29vw, 80px);
+  overflow: hidden;
+}
+
+.about19-edition__head {
+  position: relative;
+  z-index: 2;
+  padding-bottom: clamp(16px, 1.59vw, 24px);
+  border-bottom: 1px solid var(--h19-cream);
+}
+
+.about19-edition__title {
+  font-family: var(--h19-font-serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(26px, 2.38vw, 36px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--h19-cream);
+}
+
+.about19-edition__body {
+  position: relative;
+  z-index: 2;
+  margin-top: clamp(36px, 3.97vw, 60px);
+  max-width: 560px;
+}
+
+.about19-root .about19-edition__eyebrow {
+  font-family: var(--h19-font-sans);
+  font-size: clamp(14px, 1.19vw, 18px);
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: var(--h19-btn-hero);
+  margin-bottom: clamp(4px, 0.46vw, 7px);
+}
+
+.about19-root .about19-edition__numeral {
+  font-family: var(--h19-font-sans);
+  font-size: clamp(96px, 13.76vw, 208px);
+  font-weight: 400;
+  line-height: 0.8;
+  letter-spacing: -0.1em;
+  color: var(--h19-sky);
+  margin-left: -0.067em;
+  margin-bottom: clamp(28px, 3.97vw, 60px);
+}
+
+.about19-root .about19-edition__desc {
+  font-family: var(--h19-font-sans);
+  font-size: clamp(16px, 1.455vw, 22px);
+  font-weight: 300;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  color: var(--h19-cream);
+  max-width: 560px;
+}
+
+.about19-edition__stage {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 560px) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(24px, 4vw, 64px);
+  margin-top: clamp(32px, 3.2vw, 48px);
+}
+
+.about19-edition__body {
+  position: relative;
+  z-index: 2;
+  margin-top: clamp(4px, 0.8vw, 12px);
+  max-width: 560px;
+}
+
+.about19-edition__dove-wrap {
+  position: relative;
+  z-index: 1;
+  justify-self: end;
+  width: 100%;
+  max-width: 720px;
+  pointer-events: none;
+  mix-blend-mode: lighten;
+}
+
+.about19-edition__dove {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+/* 04 LETTER FROM THE SECRETARY GENERAL */
+.about19-letter {
+  width: 100%;
+  background-color: var(--h19-cream);
+  padding-top: clamp(64px, 7.94vw, 120px);
+  padding-bottom: clamp(72px, 8.47vw, 128px);
+}
+
+.about19-root .about19-letter__heading {
+  font-family: var(--h19-font-sans);
+  font-size: clamp(36px, 4.76vw, 72px);
+  font-weight: 400;
+  line-height: 0.92;
+  letter-spacing: -0.07em;
+  text-transform: uppercase;
+  color: var(--h19-navy);
+  margin-bottom: clamp(40px, 5.82vw, 88px);
+}
+
+.about19-letter__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 408fr) minmax(0, 864fr);
+  gap: clamp(32px, 3.17vw, 48px);
+  align-items: start;
+}
+
+.about19-letter__photo-frame {
+  width: 100%;
+  aspect-ratio: 408 / 640;
+  background-color: var(--h19-ice);
+  overflow: hidden;
+}
+
+.about19-letter__photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  opacity: 0.6;
+  display: block;
+}
+
+.about19-root .about19-letter__name {
+  font-family: var(--h19-font-serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(28px, 2.38vw, 36px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--h19-navy);
+  margin-top: clamp(14px, 1.32vw, 20px);
+}
+
+.about19-root .about19-letter__role {
+  font-family: var(--h19-font-sans);
+  font-size: clamp(15px, 1.19vw, 18px);
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: var(--h19-umber);
+  margin-top: 4px;
+}
+
+.about19-root .about19-letter__quote {
+  font-family: var(--h19-font-serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(34px, 4.23vw, 64px);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--h19-umber);
+  margin-bottom: clamp(20px, 1.98vw, 30px);
+}
+
+.about19-letter__paragraphs {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(16px, 1.455vw, 22px);
+  font-family: var(--h19-font-sans);
+  font-size: clamp(16px, 1.455vw, 22px);
+  font-weight: 300;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  color: var(--h19-navy);
+}
+
+/* 05 MEET THE TEAM */
+.about19-team {
+  width: 100%;
+  background-color: var(--h19-ice);
+  padding-top: clamp(64px, 7.94vw, 120px);
+  padding-bottom: clamp(72px, 9.13vw, 138px);
+}
+
+.about19-root .about19-team__heading {
+  font-family: var(--h19-font-sans);
+  font-size: clamp(36px, 4.76vw, 72px);
+  font-weight: 400;
+  line-height: 0.92;
+  letter-spacing: -0.07em;
+  text-transform: uppercase;
+  color: var(--h19-navy);
+  margin-bottom: clamp(40px, 5.69vw, 86px);
+}
+
+.about19-team__leaders {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(24px, 3.17vw, 48px);
+  margin-bottom: clamp(48px, 6.08vw, 92px);
+}
+
+.about19-team__directors {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  column-gap: clamp(16px, 1.65vw, 25px);
+  row-gap: clamp(32px, 4.5vw, 68px);
+}
+
+.about19-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.about19-card--large {
+  gap: clamp(12px, 1.19vw, 18px);
+}
+
+.about19-card--small {
+  gap: clamp(10px, 0.93vw, 14px);
+}
+
+.about19-card__photo-frame {
+  width: 100%;
+  background-color: var(--h19-cream);
+  overflow: hidden;
+}
+
+.about19-card--large .about19-card__photo-frame {
+  aspect-ratio: 408 / 481;
+}
+
+.about19-card--small .about19-card__photo-frame {
+  aspect-ratio: 244 / 288;
+}
+
+.about19-card__photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  opacity: 0.6;
+  display: block;
+}
+
+.about19-card__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.about19-card__name {
+  font-family: var(--h19-font-serif);
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--h19-navy);
+}
+
+.about19-card--large .about19-card__name {
+  font-size: clamp(26px, 2.38vw, 36px);
+}
+
+.about19-card--small .about19-card__name {
+  font-size: clamp(22px, 1.98vw, 30px);
+}
+
+.about19-card__role {
+  font-family: var(--h19-font-sans);
+  font-size: clamp(14px, 1.19vw, 18px);
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: var(--h19-umber);
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .about19-team__directors {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .about19-edition {
+    padding-bottom: clamp(48px, 8vw, 72px);
+  }
+
+  .about19-edition__stage {
+    grid-template-columns: 1fr;
+  }
+
+  .about19-edition__dove-wrap {
+    justify-self: center;
+    max-width: 440px;
+    margin-top: 12px;
+  }
+
+  .about19-letter__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about19-letter__aside {
+    max-width: 360px;
+  }
+
+  .about19-team__leaders {
+    grid-template-columns: 1fr;
+  }
+
+  .about19-team__directors {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

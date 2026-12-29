@@ -1,7 +1,7 @@
 import "bootstrap-icons/font/bootstrap-icons.css";
 // Ensure these paths match your asset structure
-import munLogo from "../../assets/images/common/mun.png";
-import alcherLogo from "../../assets/images/common/alcher.png";
+import munLogo from "../../assets/images/common/mun.webp";
+import alcherLogo from "../../assets/images/common/alcher.webp";
 
 export default function Footer() {
   return (

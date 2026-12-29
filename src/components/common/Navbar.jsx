@@ -1,6 +1,6 @@
 import { NavLink } from "react-router-dom";
-import mun from "../../assets/images/common/Group 63.png";
-import alcher from "../../assets/images/common/Mask group.png";
+import mun from "../../assets/images/common/Group 63.webp";
+import alcher from "../../assets/images/common/Mask group.webp";
 
 const Navbar = () => {
   const navLinks = [

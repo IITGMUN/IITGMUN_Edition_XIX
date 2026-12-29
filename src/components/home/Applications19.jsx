@@ -1,6 +1,6 @@
-import glassImg from "../../assets/homepage19/glass.png";
-import sandPlatesMarkers from "../../assets/homepage19/sand__plates__markers.png";
-import streamStrip from "../../assets/homepage19/stream_strip.png";
+import glassImg from "../../assets/homepage19/glass.webp";
+import sandPlatesMarkers from "../../assets/homepage19/sand__plates__markers.webp";
+import streamStrip from "../../assets/homepage19/stream_strip.webp";
 import { APPLICATION_ROLES, APPLY_URL } from "./home19Data";
 
 export default function Applications19() {

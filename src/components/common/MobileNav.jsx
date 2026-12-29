@@ -1,8 +1,8 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import ham_logo from "../../assets/images/home/Vector 11.png";
-import cross_logo from "../../assets/images/home/Vector 10.png";
-import home_logo from "../../assets/images/home/Frame 72.png";
+import ham_logo from "../../assets/images/home/Vector 11.webp";
+import cross_logo from "../../assets/images/home/Vector 10.webp";
+import home_logo from "../../assets/images/home/Frame 72.webp";
 
 export default function MobileNav() {
   // Logic: isOpen = true means menu is visible (cross icon shown)
