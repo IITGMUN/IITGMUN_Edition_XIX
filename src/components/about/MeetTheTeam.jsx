@@ -1,22 +1,22 @@
 import placeholderAvatar from "../../assets/images/about/placeholder-avatar.webp";
 
 const leadershipTeam = [
-  { name: "Name to come", role: "Secretary General", image: placeholderAvatar },
-  { name: "Name to come", role: "Director General", image: placeholderAvatar },
-  { name: "Name to come", role: "Chief of Staff", image: placeholderAvatar },
+  { name: "Rishav", role: "Secretary General", image: placeholderAvatar },
+  { name: "Ananya", role: "Director General", image: placeholderAvatar },
+  { name: "Harsh", role: "Chief of Staff", image: placeholderAvatar },
 ];
 
 const directorsTeam = [
-  { name: "Name to come", role: "Director of IP", image: placeholderAvatar },
-  { name: "Name to come", role: "Director of Delegate Affairs", image: placeholderAvatar },
-  { name: "Name to come", role: "Director of EB Affairs", image: placeholderAvatar },
-  { name: "Name to come", role: "Director of Administration", image: placeholderAvatar },
-  { name: "Name to come", role: "Director of Public Relations & Outreach", image: placeholderAvatar },
-  { name: "Name to come", role: "Director of Marketing", image: placeholderAvatar },
-  { name: "Name to come", role: "Director of Creative Content", image: placeholderAvatar },
-  { name: "Name to come", role: "Director of Design", image: placeholderAvatar },
-  { name: "Name to come", role: "Director of WebOps", image: placeholderAvatar },
-  { name: "Name to come", role: "Director of Logistics", image: placeholderAvatar },
+  { name: "Aarsh", role: "Director of IP", image: placeholderAvatar },
+  //{ name: "Name to come", role: "Director of Delegate Affairs", image: placeholderAvatar },
+  //{ name: "Name to come", role: "Director of EB Affairs", image: placeholderAvatar },
+  { name: "Krisha", role: "Director of Administration", image: placeholderAvatar },
+  //{ name: "Name to come", role: "Director of Public Relations & Outreach", image: placeholderAvatar },
+  { name: "Abhirup", role: "Director of Marketing", image: placeholderAvatar },
+  //{ name: "Name to come", role: "Director of Creative Content", image: placeholderAvatar },
+  { name: "Akansha", role: "Director of Design", image: placeholderAvatar },
+  { name: "Shreyansh", role: "Director of WebOps", image: placeholderAvatar },
+  //{ name: "Name to come", role: "Director of Logistics", image: placeholderAvatar },
 ];
 
 const renderCard = (member, index, size) => (

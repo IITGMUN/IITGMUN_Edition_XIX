@@ -27,7 +27,7 @@ const Letter = () => {
                 className="about19-letter__photo"
               />
             </div>
-            <p className="about19-letter__name">Name to come</p>
+            <p className="about19-letter__name">Rishav Kumar</p>
             <p className="about19-letter__role">
               Secretary General
               <br />
