@@ -1,143 +1,80 @@
-// STUBBED: Meet the Team section disabled — team photo assets removed to reduce repo size.
-// Original implementation (with broken/missing image imports) preserved below for reference.
-// To restore: re-add the team photo assets, uncomment, and remove the stub return below.
-/*
-import TeamCard from "./TeamCard";
+import placeholderAvatar from "../../assets/images/about/placeholder-avatar.png";
 
-// Image Imports
+const leadershipTeam = [
+  { name: "Name to come", role: "Secretary General", image: placeholderAvatar },
+  { name: "Name to come", role: "Director General", image: placeholderAvatar },
+  { name: "Name to come", role: "Chief of Staff", image: placeholderAvatar },
+];
+
+const directorsTeam = [
+  { name: "Name to come", role: "Director of IP", image: placeholderAvatar },
+  { name: "Name to come", role: "Director of Delegate Affairs", image: placeholderAvatar },
+  { name: "Name to come", role: "Director of EB Affairs", image: placeholderAvatar },
+  { name: "Name to come", role: "Director of Administration", image: placeholderAvatar },
+  { name: "Name to come", role: "Director of Public Relations & Outreach", image: placeholderAvatar },
+  { name: "Name to come", role: "Director of Marketing", image: placeholderAvatar },
+  { name: "Name to come", role: "Director of Creative Content", image: placeholderAvatar },
+  { name: "Name to come", role: "Director of Design", image: placeholderAvatar },
+  { name: "Name to come", role: "Director of WebOps", image: placeholderAvatar },
+  { name: "Name to come", role: "Director of Logistics", image: placeholderAvatar },
+];
+
+const renderCard = (member, index) => (
+  <div key={index} className="flex flex-col">
+    <div className="w-full aspect-[4/5] bg-[#ECE6D9] overflow-hidden">
+      <img
+        src={member.image}
+        alt={member.role}
+        className="w-full h-full object-cover block"
+      />
+    </div>
+    <p
+      className="font-editorial italic text-xl md:text-2xl text-[#243B55]"
+      style={{ margin: 0, marginTop: "12px" }}
+    >
+      {member.name}
+    </p>
+    <p
+      className="text-xs md:text-sm text-[#542712] leading-snug"
+      style={{ margin: 0, marginTop: "4px" }}
+    >
+      {member.role}
+    </p>
+  </div>
+);
 
 const MeetTheTeam = () => {
-  const team = [
-    [
-      "Aditya Dhaniyaal",
-      "Chief of Staff",
-      { linkedin: "#", instagram: "#" },
-      samarth,
-    ],
-    [
-      "Sumant Kumar",
-      "Director of IP",
-      { linkedin: "#", instagram: "#" },
-      pratham,
-    ],
-    [
-      "Kavya Kumar Agarwal",
-      "Director WebOps",
-      { linkedin: "#", instagram: "#" },
-      vedika,
-    ],
-    [
-      "Kamali",
-      "Director of Public Relations & Outreach",
-      { linkedin: "#", instagram: "#" },
-      kausth,
-    ],
-    [
-      "Dev Shukla",
-      "Director Administration",
-      { linkedin: "#", instagram: "#" },
-      Rishith,
-    ],
-    [
-      "Sunke Pranavasree",
-      "Director Delegate Affairs",
-      { linkedin: "#", instagram: "#" },
-      Rishith2,
-    ],
-    [
-      "Vedant Sinha",
-      "Director Marketing",
-      { linkedin: "#", instagram: "#" },
-      Rishith3,
-    ],
-    [
-      "Rabi Sonowal",
-      "Director of Creative Content",
-      { linkedin: "#", instagram: "#" },
-      advait,
-    ],
-    [
-      "Pria",
-      "Director Logistics",
-      { linkedin: "#", instagram: "#" },
-      basith,
-    ],
-    [
-      "Bhuwan Varma",
-      "Director of Design",
-      { linkedin: "#", instagram: "#" },
-      profile1,
-    ],
-    [
-      "Arsh Chand",
-      "Director of EB Affairs",
-      { linkedin: "#", instagram: "#" },
-      profile2,
-    ],
-  ];
-
-  const team2 = [
-    [
-      "Vaishnav",
-      "Secretary General",
-      { linkedin: "#", instagram: "#" },
-      adityan,
-    ],
-    [
-      "Ashwitha Manne",
-      "Director General",
-      { linkedin: "#", instagram: "#" },
-      ketan,
-    ],
-  ];
-
   return (
-    <div className="px-4 py-10 w-full relative bg-[#F3F8F9] mt-20">
-      <div className="w-full flex justify-center mb-12 md:mb-36 mt-8">
-        <div className="inline-flex justify-start items-center gap-3 md:gap-6">
-          <div className="w-16 md:w-44 h-[3px] bg-gradient-to-r from-transparent to-blue-800 rounded-l-full"></div>
-          <div className="justify-center text-blue-800 text-3xl md:text-5xl font-europa leading-6 text-center font-extrabold whitespace-nowrap">
-            Meet the Team
-          </div>
-          <div className="w-16 md:w-44 h-[3px] bg-gradient-to-r from-blue-800 to-transparent rounded-r-full"></div>
+    <section
+      className="w-full bg-[#A8C2D6]"
+      style={{ padding: "clamp(56px, 7vw, 108px) 0" }}
+    >
+      <div
+        className="w-[86%] md:w-[82%] max-w-[1240px] box-border"
+        style={{ marginLeft: "auto", marginRight: "auto" }}
+      >
+        <h2
+          className="text-3xl sm:text-4xl md:text-[48px] font-normal tracking-tight text-[#243B55] uppercase"
+          style={{ margin: 0, marginBottom: "clamp(32px, 4vw, 56px)" }}
+        >
+          MEET THE TEAM
+        </h2>
+
+        {/* Row 1: Top 3 Secretariat Leaders */}
+        <div
+          className="grid grid-cols-1 sm:grid-cols-3 gap-7 md:gap-9"
+          style={{ marginBottom: "clamp(40px, 5vw, 68px)" }}
+        >
+          {leadershipTeam.map((member, index) => renderCard(member, index))}
+        </div>
+
+        {/* Rows 2 & 3: 10 Directors (5 per row on laptop/desktop) */}
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-x-5 gap-y-9 md:gap-x-6 md:gap-y-11">
+          {directorsTeam.map((member, index) => renderCard(member, index))}
         </div>
       </div>
-
-      <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-y-12 md:gap-10 max-w-4xl mx-auto mb-12 md:mb-16">
-        {team2.map(([name, position, socialMedia, img]) => (
-          <TeamCard
-            key={name}
-            name={name}
-            position={position}
-            socialMedia={socialMedia}
-            img={img}
-            variant="pink"
-          />
-        ))}
-      </div>
-
-      <div className="w-full flex flex-wrap justify-center gap-y-12 md:gap-10 max-w-6xl mx-auto">
-        {team.map(([name, position, socialMedia, img]) => (
-          <div key={name} className="w-full md:w-[30%] flex justify-center">
-            <TeamCard
-              name={name}
-              position={position}
-              socialMedia={socialMedia}
-              img={img}
-              variant="pink"
-            />
-          </div>
-        ))}
-      </div>
-    </div>
+    </section>
   );
-};
-
-export default MeetTheTeam;
-*/
-
-const MeetTheTeam = () => {
-  return null;
 };
 
 export default MeetTheTeam;
